@@ -3,9 +3,9 @@
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://python.org)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-程序是vibecoding的，感觉挺有意思，主要是自动识别qq群里面的消息并自动回复，换言之就是自动水群。
+程序是vibecoding的，感觉挺有意思，主要是自动识别qq群里面的消息并自动回复，换言之就是自动水群。**只适用于windows系统，因为使用了cmd命令**
 
-The program is developed by vibecoding. It seems quite interesting. Its main function is to automatically identify the messages in the QQ group and automatically reply to them. In other words, it is an automatic spamming tool for the group.
+The program is developed by vibecoding. It seems quite interesting. Its main function is to automatically identify the messages in the QQ group and automatically reply to them. In other words, it is an automatic spamming tool for the group.**only avaliable for windows as we use cmd**
 
 # 主要功能介绍
 
@@ -15,13 +15,18 @@ Automatically identify the messages in the QQ group and automatically reply. An 
 
 # 安装与使用方法
 
-1. 克隆仓库(clone)
-
+1.  克隆仓库
 ```bash
-git clone https://github.com/Airsherry/qq_ai_chat
+git clone https://github.com/Airsherry/qq_ai_chat.git
 ```
 
-2. 安装依赖(require)
+2. 进入项目目录
+
+```bash
+cd qq_ai_chat
+```
+
+3. 安装依赖
 
 ```bash
 pip install -r requirements.txt
