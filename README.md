@@ -1,3 +1,23 @@
+> ⚠️ **重要免责声明**
+>
+> 本项目仅供学习和研究自动化技术原理使用。
+>
+> **请务必注意：**
+> *   本项目使用非官方技术实现，**可能违反《QQ软件许可及服务协议》**。
+> *   使用本项目可能导致你的QQ账号**被永久限制或封禁**，相关风险需自行承担。
+> *   严禁将此项目用于任何商业盈利或破坏平台安全的行为。
+> *   本人（项目作者）不对任何因使用本项目而导致的账号问题、法律责任或经济损失负责。
+>
+> ⚠️ **Important Disclaimer**
+>
+> This project is for **educational and research purposes only** – to study the principles of automation technology.
+>
+> **Please be aware:**
+> *   This project uses unofficial techniques and **seriously violates the “QQ Software License and Service Agreement”**.
+> *   Using this project may result in your QQ account being **permanently restricted or banned**. You assume all associated risks.
+> *   Commercial use or any activity that compromises platform security is strictly prohibited.
+> *   The author assumes **no responsibility** for any account issues, legal consequences, or financial losses arising from the use of this project.
+
 # 项目名称与简介
 
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://python.org)
