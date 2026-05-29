@@ -34,9 +34,19 @@ pip install -r requirements.txt
 
 # 一个简单的使用示例
 
-打开py文件，直接run就完了，确保你的qq是登录状态
+打开py文件，直接run就完了，确保你的qq是登录状态。
 
 Open the py file and just run it directly. Make sure your QQ is logged in.
+
+如果你使用的是需要api的那个版本那么你需要的是改这一行,改为你自己的api，然后再run
+
+```python
+# 请在下面填入你的 DeepSeek API Key
+DEEPSEEK_API_KEY = "sk-yourkeyhere"
+```
+
+If you use the version that need api-key,you should and must change the code in the front.
+
 
 # 贡献指南
 
