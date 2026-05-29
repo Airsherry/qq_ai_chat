@@ -1,0 +1,9 @@
+requests
+
+uiautomation
+pyperclip
+sys
+time
+subprocess
+os
+openai

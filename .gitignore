@@ -1,0 +1,16 @@
+# 本地配置和编辑器
+.env
+.vscode/
+.idea/
+
+# Python编译缓存
+__pycache__/
+*.py[cod]
+
+# 其他
+*.log
+*.DS_Store
+
+# 虚拟环境
+venv/
+env/
